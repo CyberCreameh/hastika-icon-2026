@@ -1,0 +1,157 @@
+{
+  "model": "openai/gpt-6.1-sol",
+  "endpoint": "https://rapidrouter.ai/api/v1/chat/completions",
+  "reasoning_effort": "high",
+  "max_completion_tokens": 6000,
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "hastika_task_a",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "idx": {
+                  "type": "integer"
+                },
+                "label": {
+                  "type": "string",
+                  "enum": [
+                    "Hate",
+                    "Non-Hate"
+                  ]
+                }
+              },
+              "required": [
+                "idx",
+                "label"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "items"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "max_comments_per_test_request": 10,
+  "timeout_seconds": 240,
+  "test_demo_training_positions_zero_based": [
+    6314,
+    2611,
+    2860,
+    3301,
+    1750,
+    5820,
+    2908,
+    6181,
+    2767,
+    373,
+    5330,
+    5917,
+    518,
+    6233,
+    5427,
+    442
+  ],
+  "oof_demo_training_positions_zero_based_by_fold": {
+    "0": [
+      6314,
+      2611,
+      2860,
+      3301,
+      1750,
+      5820,
+      2908,
+      6181,
+      2767,
+      373,
+      5330,
+      5917,
+      518,
+      6233,
+      5427,
+      442
+    ],
+    "1": [
+      6314,
+      2611,
+      2860,
+      3301,
+      1750,
+      5820,
+      2908,
+      6181,
+      2767,
+      373,
+      5330,
+      5917,
+      518,
+      6233,
+      5427,
+      442
+    ],
+    "2": [
+      6314,
+      3301,
+      1750,
+      2908,
+      6181,
+      2373,
+      3697,
+      2832,
+      373,
+      5427,
+      442,
+      3657,
+      4398,
+      4029,
+      3185,
+      3517
+    ],
+    "3": [
+      6314,
+      2611,
+      2860,
+      3301,
+      5820,
+      6181,
+      2373,
+      3697,
+      2767,
+      5330,
+      5917,
+      518,
+      6233,
+      2151,
+      3657,
+      207
+    ],
+    "4": [
+      2611,
+      2860,
+      1750,
+      5820,
+      2908,
+      2832,
+      4990,
+      5303,
+      2767,
+      373,
+      5330,
+      5917,
+      518,
+      6233,
+      5427,
+      442
+    ]
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "class_order": [
+    "Non-Hate",
+    "Hate"
+  ],
+  "ensemble_only": {
+    "n": 806,
+    "correct": 655,
+    "accuracy": 0.8126550868486352,
+    "macro_f1": 0.8126478769602116,
+    "class_f1": {
+      "Non-Hate": 0.813810110974106,
+      "Hate": 0.8114856429463171
+    },
+    "confusion_matrix": [
+      [
+        330,
+        81
+      ],
+      [
+        70,
+        325
+      ]
+    ]
+  },
+  "ensemble_plus_sol": {
+    "n": 806,
+    "correct": 673,
+    "accuracy": 0.8349875930521092,
+    "macro_f1": 0.8349446546167858,
+    "class_f1": {
+      "Non-Hate": 0.8376068376068376,
+      "Hate": 0.832282471626734
+    },
+    "confusion_matrix": [
+      [
+        343,
+        68
+      ],
+      [
+        65,
+        330
+      ]
+    ]
+  },
+  "macro_f1_delta": 0.02229677765657423,
+  "accuracy_delta": 0.022332506203474045,
+  "routed_count": 105,
+  "changed_count": 36,
+  "fixed": 27,
+  "broken": 9,
+  "routed": {
+    "ensemble_only": {
+      "n": 105,
+      "correct": 67,
+      "accuracy": 0.638095238095238,
+      "macro_f1": 0.6380624092888243,
+      "class_f1": {
+        "Non-Hate": 0.6346153846153846,
+        "Hate": 0.6415094339622641
+      },
+      "confusion_matrix": [
+        [
+          33,
+          19
+        ],
+        [
+          19,
+          34
+        ]
+      ]
+    },
+    "ensemble_plus_sol": {
+      "n": 105,
+      "correct": 85,
+      "accuracy": 0.8095238095238095,
+      "macro_f1": 0.8086734693877551,
+      "class_f1": {
+        "Non-Hate": 0.8214285714285714,
+        "Hate": 0.7959183673469388
+      },
+      "confusion_matrix": [
+        [
+          46,
+          6
+        ],
+        [
+          14,
+          39
+        ]
+      ]
+    }
+  },
+  "unrouted": {
+    "ensemble_only": {
+      "n": 701,
+      "correct": 588,
+      "accuracy": 0.8388017118402282,
+      "macro_f1": 0.838789901600643,
+      "class_f1": {
+        "Non-Hate": 0.8401697312588402,
+        "Hate": 0.837410071942446
+      },
+      "confusion_matrix": [
+        [
+          297,
+          62
+        ],
+        [
+          51,
+          291
+        ]
+      ]
+    },
+    "ensemble_plus_sol": {
+      "n": 701,
+      "correct": 588,
+      "accuracy": 0.8388017118402282,
+      "macro_f1": 0.838789901600643,
+      "class_f1": {
+        "Non-Hate": 0.8401697312588402,
+        "Hate": 0.837410071942446
+      },
+      "confusion_matrix": [
+        [
+          297,
+          62
+        ],
+        [
+          51,
+          291
+        ]
+      ]
+    }
+  },
+  "provenance": "Reconstructed ensemble and route from archived model and OOF inputs and scored the original saved final labels.",
+  "fingerprint": {
+    "candidates": 221,
+    "routed": 105,
+    "changed": 36,
+    "changes_outside_route": 0,
+    "nearest_stack_decision_margin": 3.0452162486649392e-06,
+    "nearest_gate_decision_margin": 0.0001633292233664818,
+    "nearest_disagreement_margin": 7.125153443141019e-05
+  }
+}
