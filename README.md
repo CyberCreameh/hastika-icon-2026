@@ -49,7 +49,7 @@ The Task A experiments began in Colab and continued in the Kaggle OOF stacking n
 
 ## Prompt and request format
 
-The original test prompt, including line breaks, is in sol_prompt.py. The file sol_configuration.json records the alias, endpoint, strict JSON schema, batch size, response-token limit, reasoning setting, timeout and demonstration positions by fold. The recorded test notebook execution was on 29 October 2026. The historical backend revision and per-response access times are unverified.
+The original test prompt, including line breaks, is in sol_prompt.py. The file sol_configuration.json records the alias, endpoint, strict JSON schema, batch size, response-token limit, reasoning setting, timeout and demonstration positions by fold. The recorded test notebook execution was on 29 October 2026.
 
 ## Dataset citation
 
